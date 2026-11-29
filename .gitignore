@@ -1,0 +1,10 @@
+# MATLAB autosave and editor backups
+*.asv
+*.m~
+*.autosave
+# Generated MATLAB / Simulink caches
+slprj/
+*.slxc
+# OS metadata
+.DS_Store
+Thumbs.db
