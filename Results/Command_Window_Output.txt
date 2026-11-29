@@ -1,0 +1,28 @@
+Target frequency: 1010.000 Hz
+Average VCO frequency: 1010.000 Hz
+VCO frequency variation (std): 1.041 Hz
+
+--- PLL Frequency-Domain Analysis ---
+Target bandwidth       : 50.00 Hz
+Closed-loop bandwidth  : 50.00 Hz
+Gain margin            : Inf dB
+Phase margin           : 54.90 degrees
+Gain crossover freq.   : 30.78 Hz
+Phase crossover freq.  : No finite crossover
+Closed-loop poles:
+ -288.6053
+ -193.4266
+ -129.6368
+
+Closed-loop system is stable.
+       PLL BANDWIDTH ANALYSIS       
+Nominal Design Bandwidth : 50.00 Hz
+Actual -3 dB Bandwidth   : 50.00 Hz
+Bandwidth (rad/s)        : 314.16 rad/s
+DC Gain                  : 1.0000
+DC Gain (dB)             : 0.00 dB
+-3 dB Reference Level    : -3.00 dB
+Gain Crossover           : 30.78 Hz
+Phase Margin             : 54.90 deg
+Closed-Loop Stable       : Yes
+>> 
